@@ -49,7 +49,7 @@ let package = Package(
       name: "MintegralAdapter",
       url:
         "https://dl.google.com/googleadmobadssdk/mediation/ios/mintegral/MintegralAdapter-8.2.0.0.zip",
-      checksum: "d3b27050dc495e7e74339052c6aef94da469ffcc960d8770a4a766524d3b7e0a"
+      checksum: "e0b69565ce7c796ecf2b47a995252fe1a0b9a11b8f1ce22d93aa48d971492eb7"
     ),
   ]
 )
